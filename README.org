@@ -1,0 +1,65 @@
+#+TITLE: Cartouche
+
+Cartouche runs review rounds among co-authors who work in Word, and posts
+the version they all signed off as a dated, public preprint. It runs on
+Linux, macOS and Windows.
+
+It grew out of a familiar problem. A draft goes out by e-mail to four
+co-authors, four edited copies come back on different days, someone merges
+them by hand, and at the end nobody can say exactly which version everyone
+agreed to. Cartouche keeps the Word files and the habits, and takes over the
+merging, the waiting and the record of who agreed to what.
+
+* What it does
+Each co-author opens the round in Word (or LibreOffice), edits with Track
+Changes, saves, and drags the file back, so nobody has to learn a new editor.
+Cartouche merges the changes and comments into one document as the replies
+arrive; you read that single version, keep what you want, and send the next
+round. A co-author who returns a round unchanged has signed it off, and the
+sign-off, made with a key tied to their ORCID iD, covers that exact version.
+Rounds are due two weeks after they go out, and a co-author who has not
+replied by then counts as having signed off. Co-authors who do not use
+Cartouche are listed by their ORCID iD, and you confirm their consent when the
+paper goes out. The bibliography travels inside the Word file, so citations
+survive every round. When everyone has signed off, the paper can be posted as
+a preprint: a public, dated page with the text, the authors and their ORCID
+iDs, a downloadable Word file, and a signed record of who agreed to which
+version and when.
+
+* Installation
+Download the file for your system from the [[https://github.com/lf-araujo/cartouche/releases][releases page]]:
+
+| System              | File                            |
+|---------------------+---------------------------------|
+| Linux (x86_64)      | =cartouche-linux-x86_64.tar.gz= |
+| Windows (x64)       | =cartouche-windows-x64.zip=     |
+| macOS (Apple chips) | =cartouche-macos-arm64.zip=     |
+| macOS (Intel)       | =cartouche-macos-x86_64.zip=    |
+
+Cartouche also needs [[https://pandoc.org][pandoc]], a word processor that opens =.docx= files
+(such as Word or LibreOffice) and, on Linux, libsodium (=libsodium23= or
+=libsodium= in your package manager). On Linux, unpack the download and copy
+=share/= into =~/.local/share= to get the menu entry and the icon.
+
+* Getting started
+1. *Create your key.* Cartouche asks for it the first time it starts. The key
+   is tied to your ORCID iD.
+2. *Add the key to your ORCID record* (Cartouche > Put the key on ORCID…), so
+   that others can confirm the key is yours.
+3. *Drop your paper on the window.* Enter your co-authors' ORCID iDs, and the
+   first round goes out.
+
+* A round with your co-authors
+The window has two piles, Awaiting ▲ at the top and ▼ Signed off below. While
+a round is out, your paper stays in Awaiting, with a badge that shows who has
+replied and when the round is due. Each co-author finds the paper in their own
+Awaiting pile, double-clicks it to open it in Word, edits, saves, and drags it
+down to Signed off; a file sent back unchanged is their sign-off. Cartouche
+merges the replies as they arrive, and when everyone has answered you open the
+merged version, keep what you want, and send the next round. Once every
+co-author has signed off, you can post the paper as a preprint. The tray icon
+tells you when something needs your attention, such as a paper to read or a
+round due within two days.
+
+* License
+MIT.
