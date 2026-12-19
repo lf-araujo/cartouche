@@ -37,9 +37,8 @@ version 3, and links c-toxcore (GPL-3, https://github.com/TokTok/c-toxcore)
 and libsodium (ISC, https://libsodium.org), both linked in statically. Its
 complete source:
 
-- wkbnode itself: https://github.com/lf-araujo/wkb-dag-tox (GPL-3.0-or-later),
-  including `tools/cross-deps.sh`, which builds the static libraries
-- the engine it is built on: https://github.com/lf-araujo/wkb-dag-ledger (MIT)
+- wkbnode itself (GPL-3.0-or-later) and the engine it is built on (MIT): on
+  request, from the maintainer of this repository
 - the Tox binding: https://github.com/lf-araujo/nim-tuntox (GPL-3)
 - c-toxcore 0.2.19: https://github.com/TokTok/c-toxcore/releases/tag/v0.2.19
 - libsodium 1.0.20: https://download.libsodium.org/libsodium/releases/

@@ -27,14 +27,7 @@ iDs, a downloadable Word file, and a signed record of who agreed to which
 version and when.
 
 * Installation
-Download the file for your system from the [[https://github.com/lf-araujo/cartouche/releases][releases page]]:
-
-| System              | File                            |
-|---------------------+---------------------------------|
-| Linux (x86_64)      | =cartouche-linux-x86_64.tar.gz= |
-| Windows (x64)       | =cartouche-windows-x64.zip=     |
-| macOS (Apple chips) | =cartouche-macos-arm64.zip=     |
-| macOS (Intel)       | =cartouche-macos-x86_64.zip=    |
+There are no downloads at the moment.
 
 Cartouche also needs [[https://pandoc.org][pandoc]], a word processor that opens =.docx= files
 (such as Word or LibreOffice) and, on Linux, libsodium (=libsodium23= or
